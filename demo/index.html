@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تفقيط | Tafqeet demo</title>
+<style>
+body{font-family:"Amiri","Noto Naskh Arabic",serif;max-width:640px;margin:2rem auto;padding:0 1rem;background:#f4faf6;color:#16352a;font-size:1.25rem}
+h1{font-size:1.6rem;margin-bottom:.2rem}p.s{margin-top:0;color:#4b6b5c;font-size:1rem}
+input,select{box-sizing:border-box;padding:.6rem;font:inherit;border:2px solid #2f8f63;border-radius:10px;background:#fff}
+input{width:100%;direction:ltr;text-align:right}
+.row{display:flex;gap:.6rem;margin:.6rem 0;flex-wrap:wrap}.row select{flex:1}
+#out{background:#fff;border-radius:10px;padding:1rem;line-height:2;min-height:3.5rem}
+ul{padding:0}li{list-style:none;display:inline-block;margin:.2rem}
+button{font:inherit;font-size:.95rem;padding:.3rem .7rem;border:1px solid #2f8f63;background:#fff;border-radius:999px;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>تفقيط</h1>
+<p class="s">اكتب رقمًا (حتى مع كسور) واختر العملة.</p>
+<input id="q" inputmode="decimal" value="25.50" autofocus>
+<div class="row">
+  <select id="cur"><option value="EGP">جنيه مصري</option><option value="SAR">ريال سعودي</option><option value="AED">درهم إماراتي</option><option value="KWD">دينار كويتي</option><option value="USD">دولار</option><option value="">بدون عملة</option></select>
+  <select id="cs"><option value="nom">مرفوع (عشرون)</option><option value="acc">منصوب (عشرين)</option></select>
+</div>
+<div id="out"></div>
+<ul id="ex"></ul>
+<script src="../dist/tafqeet.min.js"></script>
+<script>
+var q=document.getElementById('q'),cur=document.getElementById('cur'),cs=document.getElementById('cs'),out=document.getElementById('out');
+function render(){try{out.textContent=Tafqeet.tafqeet(q.value,{currency:cur.value||undefined,case:cs.value,suffix:cur.value?'فقط لا غير':''})}catch(e){out.textContent='رقم غير صحيح'}}
+['input','change'].forEach(function(e){q.addEventListener(e,render);cur.addEventListener(e,render);cs.addEventListener(e,render)});
+['11','200','1000','2000','1000000','0.5','1234.75'].forEach(function(v){var li=document.createElement('li'),b=document.createElement('button');b.textContent=v;b.onclick=function(){q.value=v;render()};li.appendChild(b);document.getElementById('ex').appendChild(li)});
+render();
+</script>
+</body>
+</html>
