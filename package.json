@@ -1,0 +1,16 @@
+{
+  "name": "tafqeet",
+  "version": "1.0.0",
+  "description": "Tiny dependency-free Arabic number to words (tafqeet): grammar-aware, with currency support.",
+  "type": "module",
+  "main": "./dist/tafqeet.esm.js",
+  "module": "./dist/tafqeet.esm.js",
+  "unpkg": "./dist/tafqeet.min.js",
+  "exports": { ".": "./dist/tafqeet.esm.js" },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": { "build": "node build.mjs", "test": "node build.mjs && node --test test/test.mjs" },
+  "keywords": ["arabic", "tafqeet", "number-to-words", "currency", "egp", "cheque"],
+  "author": "جمال أيمن",
+  "license": "MIT",
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
