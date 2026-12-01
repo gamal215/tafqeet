@@ -7,10 +7,10 @@
   "module": "./dist/tafqeet.esm.js",
   "unpkg": "./dist/tafqeet.min.js",
   "exports": { ".": "./dist/tafqeet.esm.js" },
-  "files": ["dist", "src", "README.md", "LICENSE"],
+  "files": ["dist", "src", "README.md", "LICENSE", "NOTICE"],
   "scripts": { "build": "node build.mjs", "test": "node build.mjs && node --test test/test.mjs" },
   "keywords": ["arabic", "tafqeet", "number-to-words", "currency", "egp", "cheque"],
   "author": "جمال أيمن",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "devDependencies": { "esbuild": "^0.25.0" }
 }
