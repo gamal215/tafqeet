@@ -69,4 +69,4 @@ npm test
 
 ## License
 
-MIT, copyright جمال أيمن (Gamal Ayman).
+Apache-2.0, copyright جمال أيمن (Gamal Ayman). See `LICENSE` and `NOTICE`. If you redistribute the code or a modified version, keep the `NOTICE` file and the copyright header in the files.
