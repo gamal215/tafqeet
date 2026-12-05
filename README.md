@@ -1,5 +1,7 @@
 # Tafqeet (تفقيط)
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 Tiny, dependency-free Arabic number-to-words with correct grammar: the right form of the counted noun after each range, dual and plural forms, gender, and currency amounts like cheques and invoices. About 5.8 KB minified (about 2 KB gzipped). Works in the browser and in Node.
 
 There is no npm package; use the files in `dist/` straight from this repo. Download `dist/tafqeet.esm.js` and import it:
