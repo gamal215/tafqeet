@@ -1,4 +1,7 @@
 # Tafqeet (تفقيط)
+
+![Tiny dependency-free Arabic number to words (تفقيط) with correct grammar and currency support. ~2 KB gzipped. — نسخة تجريبية](assets/screenshot.png)
+
 [العربية](README.ar.md)
 
 > Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
